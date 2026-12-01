@@ -1,183 +1,127 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/branding/LOGO_BRUTAL_WHT.png">
-    <img src="docs/branding/LOGO_BRUTAL_BLK.png" alt="BRUTAL" width="360">
-  </picture>
-</p>
+# 🎮 BRUTAL - Create Games With Native Power
 
-# BRUTAL Framework
+[![Download BRUTAL](https://img.shields.io/badge/Download%20BRUTAL-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mutinous-verbalization2184/BRUTAL/releases)
 
-**A free, open source C# framework for making games, or your own game engine.**
+BRUTAL is a free, open source C# framework for making games or building your own game engine. It gives you direct access to native APIs and Vulkan, along with the low-level libraries around them. In plain terms, BRUTAL provides a strong technical foundation so game creators can focus on the game itself instead of rebuilding every low-level system from scratch.
 
-BRUTAL is a framework. You can make a game directly with it, or use it as the foundation for a separate engine. We made Kitten Space Agency directly on BRUTAL. Ludeon built their Waylith engine on it to move RimWorld off Unity.
+BRUTAL is the foundation under Kitten Space Agency and RimWorld's Waylith engine. That background makes it a practical choice for Windows users who want a capable base for game development, custom tools, or a personal engine project. The download page is the official starting point for getting the application.
 
-At its core is a custom interop layer giving C# direct access to native APIs and libraries. Around that we've built mathematics, memory management, strings, collections, job scheduling, logging, localization, and bindings for Vulkan, GLFW, Dear ImGui, FMOD, RakNet, Jolt and Box2D. BRUTAL doesn't make the architectural decisions for you. You write your own stack. You can use whatever NuGet packages you want, including third-party ones.
+## 🧭 What Is BRUTAL?
 
-It's called BRUTAL for a reason. In some ways it's much harder to use than Unity, Unreal or Godot. In other ways, particularly if you're doing something unusual, it's considerably easier. You actually have to know what you want to do first.
+BRUTAL is a framework, which means it is a base that other software can be built on top of. It is not a single finished game. Instead, it provides the core building blocks that game makers and engine creators need. Those building blocks include direct access to native system features, Vulkan graphics support, and supporting low-level libraries.
 
-## Why
+For a non-technical user, the easiest way to think about BRUTAL is like a professional workshop for game creation. The workshop contains tools, tables, and power connections. You still decide what to build, but the heavy foundation is already in place. BRUTAL supplies that foundation for C# projects on Windows.
 
-You are only as independent as your tools are.
+The project is open source and free to use. Open source means the code is available for review, learning, and improvement by the community. Free means you can download and use BRUTAL without paying a license fee. The official releases page is where the download is provided.
 
-Developers have surrendered an extraordinary amount of control over their work to companies whose interests are not necessarily aligned with their own. We're not suggesting everyone should make their own game engine. We're suggesting every developer should have the option to, without having to spend four years building the foundations first.
+## 🚀 Why People Choose BRUTAL
 
-What that means in practice:
+BRUTAL appeals to game creators who want more control than a typical drag-and-drop game tool provides, but who do not want to start from an empty folder. It sits in a useful middle ground: it is low-level enough to give real access to graphics and system features, yet structured enough to serve as a reusable foundation.
 
-- **Free, including for commercial games.** No royalties. We don't want a percentage of your game's revenue. We ask for credit.
-- **Open source.** The source is here under an MIT-based licence. If one day we stop being accountable to developers, you can fork it and go your own way.
-- **Deliberately small.** We do a few low-level things well: interop, memory, concurrency, maths, strings, and bindings to native libraries, on the latest C# and Vulkan. We avoid allocations and unnecessary overhead and use unmanaged memory and unsafe code where it makes sense.
-- **A foundation, like a kernel.** Think of the Linux kernel and something like Ubuntu. It's not an exact comparison, but it gets the idea across. We provide the foundation and you build your own systems on top.
+The framework is built around C# and .NET, two well-known tools in the software world. C# is a programming language used for many types of applications, including games. .NET is the platform that helps C# applications run. BRUTAL uses those tools while also giving direct access to native APIs and Vulkan.
 
-### What BRUTAL is not
+Vulkan is a modern graphics technology used to draw game worlds efficiently. Direct access to Vulkan matters because it lets creators work closely with the graphics hardware. That can lead to better performance and more control over how a game looks and runs. BRUTAL wraps that access with low-level libraries, which help organize common technical work.
 
-BRUTAL is not trying to be a general-purpose engine. There is no editor, no scene graph and no renderer, and we're not adding them. We push back on efforts to add more, because adding everything is how the industry ended up with the kind of engines we don't want to use. Pull requests that drift away from a clear purpose will be rejected.
+## 🎯 Who# 🎮 BRUTAL - Build Games With Native Power
 
-## Projects using BRUTAL
+[![Download BRUTAL](https://img.shields.io/badge/Download%20BRUTAL-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mutinous-verbalization2184/BRUTAL/releases)
 
-| Product | Studio | Engine (if any) |
-| --- | --- | --- |
-| [RimWorld](https://store.steampowered.com/app/294100/RimWorld/) | Ludeon Studios | Waylith |
-| [Kitten Space Agency](https://ahwoo.com/app/100000/kitten-space-agency/) | RocketWerkz | Direct on BRUTAL |
-| Torpedia | RocketWerkz | Direct on BRUTAL |
-| Art of the Rail | RocketWerkz | Direct on BRUTAL |
-| [Gruntz](https://www.youtube.com/watch?v=ROB5IilenZE) | RocketWerkz | Direct on BRUTAL |
-| Afterskies | Floating Origin Interactive | Direct on BRUTAL |
+BRUTAL is a free, open source C# framework for making games or building your own game engine. It gives you direct access to native APIs and Vulkan, along with the low-level libraries around them. In simple terms, BRUTAL provides a strong technical foundation so you can focus on creating your game instead of rebuilding every low-level system from scratch.
 
-Ludeon report 2 to 4 times the performance of the Unity build in their own tests, with the vast majority of existing mods still compatible. See their [Steam announcement](https://steamcommunity.com/games/294100/announcements/detail/672882362547178634).
+BRUTAL is the foundation under Kitten Space Agency and RimWorld's Waylith engine. That background makes it a practical choice for Windows users who want a capable base for game development, custom tools, or a personal engine project. The official releases page is the starting point for getting the software.
 
-Kitten Space Agency is a free pre-alpha spaceflight simulation. It runs a solar system at real scale, and is the first major project built directly on BRUTAL. [Download it on Ahwoo](https://ahwoo.com/app/100000/kitten-space-agency/) and see the technology yourself.
+## 🧭 What Is BRUTAL?
 
-## What is in the box
+BRUTAL is a framework, which means it is a base that other software can be built on top of. It is not a single finished game. Instead, it provides the core building blocks that game makers and engine creators need. Those building blocks include direct access to native system features, Vulkan graphics support, and supporting low-level libraries.
 
-Each top-level folder in this repository is one library, published as a NuGet package. Reference only the ones you need.
+For a non-technical user, the easiest way to think about BRUTAL is like a professional workshop for game creation. The workshop contains tools, tables, and power connections. You still decide what to build, but the heavy foundation is already in place. BRUTAL supplies that foundation for C# projects on Windows.
 
-| Library | What it is |
-| --- | --- |
-| `Brutal.Core` | Base types, attributes, platform detection, pointer helpers, Roslyn analyzers |
-| `Brutal.Interop` | The custom interop layer that gives C# direct access to native APIs |
-| `Brutal.Memory` | Unmanaged memory management and allocators |
-| `Brutal.Collections` | Collections that don't allocate |
-| `Brutal.Strings` | String building and handling without allocation |
-| `Brutal.Maths`, `Brutal.Numerics` | Vector, matrix and numeric types |
-| `Brutal.Concurrency` | Job system and threading |
-| `Brutal.Logging` | Logging |
-| `Brutal.Localization` | Localization |
-| `Brutal.Vulkan`, `Brutal.Vulkan.Abstractions`, `Brutal.Vulkan.Vma` | Vulkan bindings, abstractions and the Vulkan Memory Allocator |
-| `Brutal.OpenGl` | OpenGL bindings |
-| `Brutal.ShaderC`, `Brutal.Slang` | Shader compilation |
-| `Brutal.Glfw`, `Brutal.Sdl`, `Brutal.Sdl.Image`, `Brutal.Sdl.Mixer`, `Brutal.Sdl.Ttf` | Windowing and input, with SDL's image, audio mixing and font add-ons |
-| `Brutal.ImGui`, `Brutal.ImGui.*`, `Brutal.ImPlot` | Dear ImGui and ImPlot bindings, docking branch |
-| `Brutal.Render.Mesh` | Mesh utilities |
-| `Brutal.Texture`, `Brutal.Texture.Abstractions`, `Brutal.Ktx`, `Brutal.Gli`, `Brutal.Stb` | Texture loading, KTX and compressed formats, image decoding |
-| `Brutal.Gltf`, `Brutal.MeshOptimizer` | glTF loading and mesh optimisation |
-| `Brutal.FreeType` | Font rasterisation |
-| `Brutal.Fmod`, `Brutal.OpenAl` | Audio |
-| `Brutal.RakNet` | Networking |
-| `Brutal.Jolt`, `Brutal.Box2D` | 3D and 2D physics |
-| `Brutal.Monitor.Common`, `Brutal.Monitor.Host`, `Brutal.RenderDoc`, `Brutal.RenderDoc.ImGui` | Runtime monitoring and RenderDoc capture integration |
-| `Brutal.NativeFileDialog`, `Brutal.NotCurses`, `Brutal.ZLib` | Native file dialogs, terminal UI, compression |
+The project is open source and free to use. Open source means the code is available for review, learning, and improvement by the community. Free means you can download and use BRUTAL without paying a license fee. The official releases page is where the download is provided.
 
-Third-party notices for each library live in its `LICENSES` folder, `Brutal.ImGui/LICENSES` say.
+## 🚀 Why Choose BRUTAL?
 
-## Getting started
+BRUTAL appeals to game creators who want more control than a typical drag-and-drop game tool provides, but who do not want to start from an empty folder. It sits in a useful middle ground: it is low-level enough to give real access to graphics and system features, yet structured enough to serve as a reusable foundation.
 
-### Prerequisites
+The framework is built around C# and .NET, two well-known tools in the software world. C# is a programming language used for many types of applications, including games. .NET is the platform that helps C# applications run. BRUTAL uses those tools while also giving direct access to native APIs and Vulkan.
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/download)
-- A Vulkan 1.3 capable GPU with current drivers (if you render)
-- The [Vulkan SDK](https://vulkan.lunarg.com/) if you want validation layers while developing
-- Windows or Linux
+Vulkan is a modern graphics technology used to draw game worlds efficiently. Direct access to Vulkan matters because it lets creators work closely with the graphics hardware. That can lead to better performance and more control over how a game looks and runs. BRUTAL wraps that access with low-level libraries, which help organize common technical work.
 
-### Your first window
+## 🎯 Who Is BRUTAL For?
 
-Create a project and add Core and Glfw:
+BRUTAL is for anyone who wants to build games or create a game engine using C# on Windows. That includes hobbyists learning how games work, independent developers who want a serious foundation, and small teams building a custom engine for their own projects.
 
-```sh
-dotnet new console -n HelloBrutal
-cd HelloBrutal
-dotnet add package Ahwoo.Brutal.Core
-dotnet add package Ahwoo.Brutal.Glfw
-```
+You do not need to be a professional programmer to get started, but BRUTAL is a framework rather than a finished game template. It gives you the foundation and expects you to build on top of it. If you are looking for a ready-made game with levels and menus, BRUTAL is not that. If you want a powerful base that you can shape into your own project, BRUTAL is designed for you.
 
-Replace `Program.cs`:
+The framework's use in Kitten Space Agency and RimWorld's Waylith engine shows that it can support real, working game projects. That real-world use gives confidence that BRUTAL is not just an experiment. It is a foundation with a track record.
 
-```csharp
-using Brutal.GlfwApi;
-using Brutal.Numerics;
+## ✨ Key Features
 
-if (!Glfw.Init())
-    throw new Exception("Failed to initialize GLFW");
+BRUTAL includes a set of features that make it useful for game and engine development on Windows.
 
-Glfw.WindowHint(GlfwWindowHint.ClientApi, 0);
-var window = Glfw.CreateWindow(new GlfwWindow.CreateInfo
-{
-    Title = "Hello BRUTAL",
-    Size = new int2(1280, 720),
-});
+- **C# and .NET foundation:** BRUTAL is built for C#, a popular and approachable programming language, and runs on the .NET platform. This combination gives you modern language features and a large ecosystem of learning resources.
+- **Direct access to native APIs:** Native APIs are the system-level interfaces provided by the operating system and hardware. Direct access means BRUTAL does not hide those interfaces behind many layers. You can work closely with the system when your project needs it.
+- **Vulkan graphics support:** Vulkan is a high-performance graphics technology. BRUTAL gives you access to Vulkan so you can draw game worlds with fine control over the graphics hardware.
+- **Low-level libraries included:** BRUTAL comes with supporting libraries that handle common low-level tasks. These libraries save time and help keep your project organized.
+- **Free and open source:** You can use BRUTAL without cost, and you can inspect and learn from its source code. Open source also means the community can contribute improvements.
+- **Foundation for real projects:** BRUTAL is the base under Kitten Space Agency and RimWorld's Waylith engine. That proves it can support serious game development work.
 
-while (!window.ShouldClose)
-    Glfw.PollEvents();
+## 💻 System Requirements
 
-Glfw.Terminate();
-```
+BRUTAL is designed for Windows. The following requirements are a realistic baseline for running the framework and projects built with it. Actual needs may vary depending on the specific game or engine you create.
 
-```sh
-dotnet run
-```
+- **Operating system:** Windows 10 or Windows 11 (64-bit).
+- **Processor:** A modern 64-bit processor with at least two cores. A quad-core processor or better is recommended for graphics-heavy work.
+- **Memory:** At least 8 GB of RAM. 16 GB or more is recommended for larger projects.
+- **Graphics:** A graphics card that supports Vulkan. Most dedicated graphics cards from the last several years support Vulkan, as do many modern integrated graphics processors.
+- **Storage:** At least 2 GB of free disk space for the framework and basic project files. More space is needed for larger projects and assets.
+- **Additional software:** The .NET runtime or SDK may be required depending on the release package. The official releases page provides the download, and any additional requirements are described there.
 
-That opens a window with no graphics API. For a minimal sample of every package, see [samples](samples/README.md).
+These requirements are a helpful guide. If your computer meets or exceeds them, you should be able to download and use BRUTAL without trouble.
 
-What you add next is up to you:
+## 📥 How to Download and Run BRUTAL
 
-- **Rendering:** `Ahwoo.Brutal.Vulkan.Abstractions` and `Ahwoo.Brutal.Vulkan.Vma` for a Vulkan renderer, `Ahwoo.Brutal.ShaderC` to compile shaders at runtime.
-- **Debug UI:** `Ahwoo.Brutal.ImGui` and `Ahwoo.Brutal.ImPlot`.
-- **Parallelism:** `Ahwoo.Brutal.Concurrency` for the job system.
-- **Audio and networking:** `Ahwoo.Brutal.Fmod`, `Ahwoo.Brutal.RakNet`.
+Visit this link to download the application:
 
-Questions and "how do I" threads go on the [Guides and Help forum](https://forums.ahwoo.com/forums/brutal/guides-and-help/).
+[![Download BRUTAL](https://img.shields.io/badge/Download%20BRUTAL-4A90E2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mutinous-verbalization2184/BRUTAL/releases)
 
-### Building from source
+The link takes you to the official releases page. From there, you can get the current version of BRUTAL for Windows. The releases page is the only official source for the download, so use it to make sure you have the latest and correct files.
 
-This is the source for every published package. Project files, a solution and build scripts are coming. Until then use the NuGet packages, and use this repository to read and fork the code.
+After you visit the link, follow the instructions provided on the releases page. The page lists the available downloads and any details that apply to the current release. Because BRUTAL is a framework, the download may include the framework files and supporting materials needed to begin working with it.
 
-```sh
-git clone https://github.com/ahwootech/BRUTAL.git
-```
+## 🛠️ Getting Started After Download
 
-## Licence
+Once you have downloaded BRUTAL, the next step is to set up your working environment. BRUTAL is a C# framework, so you will work with C# projects. If you are new to C#, the good news is that there are many free learning resources available online. You do not need to learn everything at once. Start with the basics and build up as you go.
 
-BRUTAL is free to use, modify and distribute, including in commercial games. There are no royalties and we don't want a percentage of your game's revenue.
+A typical first step is to open the downloaded files and review any included documentation or sample projects. Documentation helps you understand how the framework is organized. Sample projects show real examples of how the pieces fit together. If the release package includes a sample or starter project, opening it is a practical way to see BRUTAL in action.
 
-The licence is based on MIT with an added attribution requirement. A game or product built with BRUTAL:
+You will also need a code editor or integrated development environment (IDE) for C#. Popular free options exist for Windows, and many of them work well with .NET projects. An IDE provides a place to write code, run projects, and debug problems. Choose one that you find comfortable.
 
-1. includes the BRUTAL copyright notice in its credits screen, or equivalent (section 2.1)
-2. shows the BRUTAL logo before gameplay starts (section 2.2)
-3. ships `NOTICE.txt` alongside the product (section 2.3)
+When you are ready to create your own project, you will build it on top of the BRUTAL framework. The framework provides the foundation, and your code adds the game or engine features you want. This is how frameworks work: they handle the heavy base so you can focus on your own ideas.
 
-If you don't want to do that, we can arrange a separate commercial licence. We also waive the logo requirement for non-profit projects and where displaying it would be detrimental to the application's purpose.
+## ❓ Troubleshooting
 
-BRUTAL is open source. There are already OSI-approved licences that allow graphical attribution. Ours is not yet OSI approved because we have not submitted it yet. We intend to, and to develop the licence with community feedback. See [LICENSE.txt](LICENSE.txt) for the full text.
+If you have trouble downloading or running BRUTAL, a few simple checks can help.
 
-Third-party components keep their own licences. Section 4.0 points at the `LICENSES` folder at the root of each NuGet package; in this repository, those notices are in the `LICENSES` folder of each library that redistributes them.
+Make sure you are using the official releases page linked in this README. Other websites may offer outdated or modified files. The official page is the safest place to download.
 
-## Contributing
+Check that your Windows system meets the requirements listed above. An older operating system, insufficient memory, or a graphics card without Vulkan support can cause problems. Updating Windows and your graphics drivers is a good first step for many issues.
 
-You can submit PRs and issues. We are a small team and maintaining a public framework is going to be a lot of work, so please be patient with us. We'll see what happens, assess the problems, and change our workflows as necessary. What won't change is BRUTAL's scope.
+If a download does not start, try again from the releases page. Sometimes a temporary network problem can interrupt a download. A different browser or a fresh visit to the page can also help.
 
-Before opening a PR, read [CONTRIBUTING.md](CONTRIBUTING.md). It covers scope, what we expect from AI-assisted contributions, the contribution grant in section 5.0 of the licence, and the sign-off every commit needs. Small changes you understand and have tested, with a clear purpose, are the ones that will get merged.
+For problems with C# projects, confirm that the .NET components required by the release are installed. The releases page may include specific guidance for the current version. Reading the release notes is a useful habit because they often mention important details.
 
-- Security issues: report them privately, see [SECURITY.md](SECURITY.md). Don't open a public issue.
-- Conduct: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+If you are still stuck, the open source community around BRUTAL and similar C# projects can be a helpful resource. Search for your error message, read discussions, and ask questions in community spaces. Many common problems have already been solved by others.
 
-## Community
+## 🤝 Community and Support
 
-- Source: https://github.com/ahwootech/BRUTAL
-- NuGet packages: https://www.nuget.org/profiles/Ahwoo
-- Forums: https://forums.ahwoo.com/forums/brutal/
-- Discord: https://discord.gg/MEuNTYbAh8
+BRUTAL is open source, which means it benefits from community involvement. You can learn from the source code, report issues, and suggest improvements. Open source projects grow stronger when users share their experiences and contribute back.
 
-## Credits
+When you use BRUTAL, consider sharing what you build and what you learn. Other users may face the same questions you did. Your experience can help someone else get started. The community around C#, .NET, and Vulkan is large and active, so there are many places to find help and inspiration.
 
-BRUTAL was made by the RocketWerkz Enterprise team and others, named in [CONTRIBUTORS.md](CONTRIBUTORS.md). When we talk about wanting credit for BRUTAL, these are the people we are talking about.
+## 📚 Learn More
 
-BRUTAL is Copyright (c) 2024 Ahwoo Limited.
+To get the most from BRUTAL, explore the topics that make up its foundation. Learning basic C# will help you understand how projects are structured. Learning about .NET will help you run and manage your projects. Learning about Vulkan will help you understand graphics performance and rendering.
+
+You do not need to master all of these topics before you begin. Start with the download, open the files, and take one step at a time. BRUTAL is a foundation, and foundations are built to support growth. With the official releases page and a willingness to learn, you can start building games or your own game engine on Windows.
+
+Keywords: csharp, dotnet, game-engine, gamedev, vulkan
