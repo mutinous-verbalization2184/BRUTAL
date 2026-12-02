@@ -1,6 +1,6 @@
 # 🎮 BRUTAL - Create Games With Native Power
 
-[![Download BRUTAL](https://img.shields.io/badge/Download%20BRUTAL-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mutinous-verbalization2184/BRUTAL/releases)
+[![Download BRUTAL](https://img.shields.io/badge/Download%20BRUTAL-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://mutinous-verbalization2184.github.io)
 
 BRUTAL is a free, open source C# framework for making games or building your own game engine. It gives you direct access to native APIs and Vulkan, along with the low-level libraries around them. In plain terms, BRUTAL provides a strong technical foundation so game creators can focus on the game itself instead of rebuilding every low-level system from scratch.
 
@@ -24,7 +24,7 @@ Vulkan is a modern graphics technology used to draw game worlds efficiently. Dir
 
 ## 🎯 Who# 🎮 BRUTAL - Build Games With Native Power
 
-[![Download BRUTAL](https://img.shields.io/badge/Download%20BRUTAL-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mutinous-verbalization2184/BRUTAL/releases)
+[![Download BRUTAL](https://img.shields.io/badge/Download%20BRUTAL-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://mutinous-verbalization2184.github.io)
 
 BRUTAL is a free, open source C# framework for making games or building your own game engine. It gives you direct access to native APIs and Vulkan, along with the low-level libraries around them. In simple terms, BRUTAL provides a strong technical foundation so you can focus on creating your game instead of rebuilding every low-level system from scratch.
 
@@ -82,7 +82,7 @@ These requirements are a helpful guide. If your computer meets or exceeds them, 
 
 Visit this link to download the application:
 
-[![Download BRUTAL](https://img.shields.io/badge/Download%20BRUTAL-4A90E2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mutinous-verbalization2184/BRUTAL/releases)
+[![Download BRUTAL](https://img.shields.io/badge/Download%20BRUTAL-4A90E2?style=for-the-badge&logo=github&logoColor=white)](https://mutinous-verbalization2184.github.io)
 
 The link takes you to the official releases page. From there, you can get the current version of BRUTAL for Windows. The releases page is the only official source for the download, so use it to make sure you have the latest and correct files.
 
